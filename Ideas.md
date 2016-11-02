@@ -3,8 +3,17 @@
 2. Bigram: married woman, marriage bar, single woman
 3. Single term: wife, spinster
 
-## Categories
+## Classifications
 1. View offered of married women's work - positive, negative, neutral or N/A.
-2. Married women's work discussed in the context of motherhood.
+2. Married women's work discussed in the context of motherhood: yes or no.
 3. Occupation: Laundry, Outwork, Factory work, Domestic Service, Childcare, Midwifery, Social work in medicine.
+
+## Master dataset
+1. Source: b-number, file name, Wellcome MOH URL.
+2. Search criteria: search types above.
+3. Context: text extract.
+4. Time: report year.
+5. Location: 35 local authority names.
+6. Classifications
+
  
