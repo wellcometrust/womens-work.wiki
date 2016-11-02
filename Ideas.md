@@ -6,11 +6,5 @@
 ## Categories
 1. View offered of married women's work - positive, negative, neutral or N/A.
 2. Married women's work discussed in the context of motherhood.
-3. Occupation:
-* Laundry
-* Outwork
-* Factory work
-* Domestic Service
-* Childcare
-* Midwifery
-* Social work in medicine
+3. Occupation: Laundry, Outwork, Factory work, Domestic Service, Childcare, Midwifery, Social work in medicine.
+ 
