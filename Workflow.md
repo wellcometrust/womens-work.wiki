@@ -1,4 +1,5 @@
 **Text mining workflow**
+
 1. Search using Python
 2. Output 1 = spreadsheets
 3. Clean the data manually
