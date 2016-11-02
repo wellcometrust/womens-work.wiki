@@ -16,4 +16,11 @@
 5. Location: 35 local authority names.
 6. Classifications
 
+## Stories
+1. Acceptability of married women's work
+2. Expectation of motherhood
+3. Occupation getting more middle class and skilled
+
+
+
  
