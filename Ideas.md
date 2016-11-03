@@ -21,6 +21,8 @@
 2. Expectation of motherhood
 3. Occupation getting more middle class and skilled
 
-
+## Visualisation
+1. Summary tooltip: No. of records; Year; Tag of classifications; Orininal report place name.
+2. Detailed information - TBC
 
  
